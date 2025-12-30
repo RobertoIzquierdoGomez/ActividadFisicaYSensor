@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#fec7d7"
+    android:orientation="vertical"
+    >
+    <TextView
+        android:id="@+id/tituloMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo_main"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="15dp"
+        android:textColor="#0e172c"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#f9f8fc"
+        android:layout_marginBottom="15dp"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        >
+        <TextView
+            android:id="@+id/etiquetaActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/etiqueta_actividad"
+            android:textColor="#0e172c"
+            android:layout_marginTop="14dp"
+            android:padding="12dp"
+            android:textSize="17sp"
+            />
+
+        <EditText
+            android:id="@+id/etNombreActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:inputType="text"
+            android:hint="Escribe el nombre de la actividad..."
+            android:textSize="14sp"
+            />
+
+        <TextView
+            android:id="@+id/etiquetaTiempo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/etiqueta_tiempo"
+            android:textColor="#0e172c"
+            android:layout_marginTop="14dp"
+            android:padding="12dp"
+            android:textSize="17sp"
+            />
+
+        <EditText
+            android:id="@+id/etTiempo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:inputType="number"
+            android:hint="Duración actividad (mins)..."
+            android:textSize="14sp"
+            />
+
+        <Button
+            android:id="@+id/btnGuardarActividad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_guardar_actividad"
+            android:layout_margin="12dp"
+            android:backgroundTint="#0e172c"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1"
+        android:layout_margin="15dp"
+        android:background="#f9f8fc"
+        >
+
+        <TextView
+            android:id="@+id/tvTituloLista"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_lista_actividades"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_margin="10dp"
+            android:textColor="#0e172c"
+            />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvActividades"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:textColor="#0e172c"
+            android:scrollbars="vertical"
+            />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnSesionTiempoReal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#0e172c"
+        android:text="@string/btn_sesion_actividad_real"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        />
+
+</LinearLayout>

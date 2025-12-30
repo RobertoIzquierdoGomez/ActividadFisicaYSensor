@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#d9d4e7"
+    android:id="@+id/layout_second"
+    >
+    <TextView
+        android:id="@+id/tituloSecond"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo_second"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="15dp"
+        android:textColor="#0e172c"
+        />
+
+    <TextView
+        android:id="@+id/tvInfoSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/explicacion_sesion"
+        android:textSize="16sp"
+        android:textColor="@color/cardview_dark_background"
+        android:layout_weight="1"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        />
+
+    <Button
+        android:id="@+id/btnFinalizarSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Finalizar sesión"
+        android:layout_marginBottom="16dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        />
+
+
+</LinearLayout>

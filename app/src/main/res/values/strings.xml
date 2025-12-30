@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ActividadFísicaSensores</string>
+    <string name="titulo_main">Tarik Fit</string>
+    <string name="etiqueta_actividad"><u>Indica la actividad a realizar:</u></string>
+    <string name="etiqueta_tiempo"><u>Indica el tiempo de la actividad:</u></string>
+    <string name="btn_guardar_actividad">Guardar Actividad</string>
+    <string name="titulo_lista_actividades">Lista de las actividades</string>
+    <string name="btn_sesion_actividad_real">Sesión en tiempo real</string>
+    <string name="titulo_second">Sesión en tiempo real</string>
+    <string name="explicacion_sesion">En esta ventana verás la intensidad del ejercicio en función del color del fondo.\n\n
+        • Verde: poca intensidad.\n
+        • Naranja: intensidad media.\n
+        • Rojo: intensidad fuerte.\n
+    </string>
+</resources>
